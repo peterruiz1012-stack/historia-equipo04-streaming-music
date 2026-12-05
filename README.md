@@ -14,6 +14,9 @@ streaming de musica
 dataset
 https://docs.google.com/spreadsheets/d/1whZiuTvBy4DUfgwMwwVtmJ4hA6fL3EuEGvj6ZDO5SD0/edit?gid=367736446#gid=367736446https://docs.google.com/spreadsheets/d/1whZiuTvBy4DUfgwMwwVtmJ4hA6fL3EuEGvj6ZDO5SD0/edit?gid=367736446#gid=367736446 
 
+Enlace hecho con IA:
+https://peterruiz1012-stack.github.io/historia-equipo04-streaming-music/index.html
+
 filas y columnas 
 454 filas, 10 columnas 
 
